@@ -1,0 +1,13 @@
+// Updated VIP page wrapper
+<div
+  style={{
+    position: "relative",
+    backgroundImage: "url('/logo_jaguar.png')",
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+    minHeight: "100vh"
+  }}
+>
+  <div className="candle-flicker"></div>
+  {/* page content here */}
+</div>

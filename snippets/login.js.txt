@@ -1,0 +1,19 @@
+// Updated login.js outer structure
+const bg = '/assets/login_bg.png';
+
+export default function Login() {
+  return (
+    <div
+      style={{
+        position: "relative",
+        backgroundImage: `url(${bg})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        minHeight: "100vh"
+      }}
+    >
+      <div style={{position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.45)'}} />
+      {/* your login form content here */}
+    </div>
+  );
+}
